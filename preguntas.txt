@@ -1,0 +1,14 @@
+-¿Cuál es el punto más débil de PGP?
+El punto más débil de PGP (Pretty Good Privacy) radica principalmente en el manejo y la gestión de las claves privadas.
+
+-¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+El cifrado simétrico es especialmente útil cuando se necesita:
+
+Alta velocidad para cifrar grandes volúmenes de datos.
+
+Bajo consumo de recursos, lo que es importante en dispositivos con capacidad limitada.
+
+Simplicidad y eficiencia cuando las claves ya están seguras y no requieren la complejidad del intercambio asimétrico.
+
+-¿En qué consiste el ciclo de vida del desarrollo de software seguro (etapa por etapa)?
+El Ciclo de Vida del Desarrollo de Software Seguro (SSDLC) es un enfoque que integra prácticas de seguridad en cada fase del desarrollo de software, comenzando con la planificación y definición de requisitos, donde se establecen los objetivos de seguridad y se evalúan los riesgos. Luego, en el diseño, se crean arquitecturas seguras y patrones de diseño que protejan los datos y procesos. Durante la fase de desarrollo y codificación, se implementan mejores prácticas para evitar vulnerabilidades comunes. A continuación, se realizan pruebas de seguridad rigurosas, como pentesting y análisis de vulnerabilidades, para identificar posibles fallos. Después, el software se despliega de forma segura en el entorno de producción, asegurando configuraciones y accesos. En el mantenimiento y monitoreo continuo, se supervisa la seguridad del software a lo largo de su vida útil, aplicando actualizaciones y parches cuando sea necesario. Finalmente, se realiza una evaluación post-despliegue para gestionar incidentes y se retira el software de manera segura cuando ya no es necesario.
